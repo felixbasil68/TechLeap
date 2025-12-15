@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm fixed-top">
+    <nav className="navbar navbar-expand-lg navbar-dark bg-success shadow-sm fixed-top">
       <div className="container">
         <Link className="navbar-brand fw-bold" to="/">TechLeap Academy</Link>
 
